@@ -1,0 +1,2 @@
+John Doe | john@email.com | HTML,CSS,PHP
+Suwarna Bista Chhetri | np02cs4a240097@bicnepal.edu.np | html,java,CSS
